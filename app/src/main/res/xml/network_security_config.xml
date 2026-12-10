@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yalnızca HTTPS; sistem CA'larına güvenilir. Üçüncü taraf ve hassas veri taşımayan bir API için
+     sertifika pinning bilinçli olarak kullanılmaz (CA zinciri değişince uygulamayı kilitleyebilir). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

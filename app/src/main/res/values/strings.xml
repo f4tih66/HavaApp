@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HavaApp</string>
+
+    <!-- Navigasyon -->
+    <string name="nav_weather">Hava</string>
+    <string name="nav_favorites">Favoriler</string>
+
+    <!-- Arama -->
+    <string name="search_hint">Şehir veya ilçe ara</string>
+    <string name="search_clear">Aramayı temizle</string>
+    <string name="search_no_results">“%1$s” için sonuç bulunamadı</string>
+    <string name="search_recent">Son aramalar</string>
+    <string name="search_recent_clear">Temizle</string>
+    <string name="use_my_location">Konumumu kullan</string>
+    <string name="locating">Konum bulunuyor…</string>
+
+    <!-- Karşılama -->
+    <string name="welcome_title">HavaApp’e hoş geldin</string>
+    <string name="welcome_body">Bulunduğun yerin havasını görmek için konumunu kullanabilir ya da bir şehir arayabilirsin.</string>
+    <string name="welcome_popular">Popüler şehirler</string>
+    <string name="welcome_privacy">Konumun yalnızca yaklaşık olarak (~1 km) kullanılır ve hiçbir yere kaydedilmez.</string>
+
+    <!-- Hava ekranı -->
+    <string name="local_time">Yerel saat %1$s</string>
+    <string name="feels_like">Hissedilen %1$s</string>
+    <string name="high_low">En yüksek %1$s · En düşük %2$s</string>
+    <string name="updated_at">Güncellendi %1$s</string>
+    <string name="offline_banner">Çevrimdışısın. Son güncellemedeki veriler gösteriliyor (%1$s).</string>
+    <string name="favorite_add">Favorilere ekle</string>
+    <string name="favorite_remove">Favorilerden çıkar</string>
+    <string name="share">Paylaş</string>
+    <string name="share_chooser">Hava durumunu paylaş</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="unit_toggle_desc">Sıcaklık birimi</string>
+    <string name="section_assistant">Kombin ve şemsiye asistanı</string>
+    <string name="assistant_top">Üst giyim</string>
+    <string name="assistant_umbrella">Şemsiye ve rüzgar</string>
+    <string name="assistant_sun">Güneş ve UV</string>
+    <string name="section_hourly">Saatlik tahmin</string>
+    <string name="hourly_now">Şimdi</string>
+    <string name="section_daily">7 günlük tahmin</string>
+    <string name="day_today">Bugün</string>
+    <string name="day_tomorrow">Yarın</string>
+    <string name="section_details">Detaylar</string>
+    <string name="detail_wind">Rüzgar</string>
+    <string name="detail_humidity">Nem</string>
+    <string name="detail_uv">UV indeksi</string>
+    <string name="detail_aqi">Hava kalitesi</string>
+    <string name="detail_pm25">PM2.5</string>
+    <string name="detail_rain">Yağış (12 sa)</string>
+    <string name="detail_sunrise">Gün doğumu</string>
+    <string name="detail_sunset">Gün batımı</string>
+    <string name="section_activities">Aktivite skorları</string>
+    <string name="score_out_of_ten">%1$d/10</string>
+    <string name="attribution">Hava verileri: Open-Meteo.com (CC BY 4.0)</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="loading">Yükleniyor</string>
+
+    <!-- Hava kalitesi seviyeleri (Avrupa AQI) -->
+    <string name="aqi_good">İyi</string>
+    <string name="aqi_fair">Makul</string>
+    <string name="aqi_moderate">Orta</string>
+    <string name="aqi_poor">Kötü</string>
+    <string name="aqi_very_poor">Çok kötü</string>
+    <string name="aqi_extreme">Son derece kötü</string>
+
+    <!-- Favoriler -->
+    <string name="favorites_title">Favoriler</string>
+    <string name="favorites_empty_title">Henüz favori şehrin yok</string>
+    <string name="favorites_empty_body">Hava ekranındaki kalp simgesine dokunarak şehirleri buraya ekleyebilirsin.</string>
+    <string name="favorites_empty_action">Şehir ara</string>
+    <string name="favorites_current">Şu an görüntülenen şehir</string>
+    <string name="favorites_warmer">%1$s şehrine göre %2$s daha sıcak</string>
+    <string name="favorites_colder">%1$s şehrine göre %2$s daha serin</string>
+    <string name="favorites_same">%1$s ile aynı sıcaklıkta</string>
+    <string name="favorites_updated">Güncellendi %1$s</string>
+    <string name="favorites_not_updated">Henüz güncellenmedi</string>
+    <string name="favorites_delete">%1$s favorilerden kaldır</string>
+
+    <!-- Bildirim mesajları (Snackbar) -->
+    <string name="msg_favorite_added">%1$s favorilere eklendi</string>
+    <string name="msg_favorite_removed">%1$s favorilerden çıkarıldı</string>
+    <string name="msg_undo">Geri al</string>
+    <string name="msg_location_denied">Konum izni verilmedi. Şehir arayarak devam edebilirsin.</string>
+    <string name="msg_refresh_partial">%1$d şehir güncellenemedi. İnternet bağlantını kontrol et.</string>
+</resources>

@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Yerel yapılandırma (SDK yolu, kişisel ayarlar) — asla commit edilmez
+local.properties
+*.keystore
+*.jks
+keystore.properties
+secrets.properties
+.env
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+
+# Derleme çıktıları ve arşivler
+*.apk
+*.aab
+*.zip

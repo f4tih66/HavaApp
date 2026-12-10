@@ -68,9 +68,11 @@ kotlinx.serialization · Room · DataStore · Coroutines/Flow
 ## Kurulum ve çalıştırma
 
 1. Projeyi Android Studio ile açın.
-2. **Gradle JDK olarak 17 veya 21 seçin:** *Settings → Build, Execution, Deployment → Build Tools → Gradle → Gradle JDK*.
-   Gradle 8.9, Java 25 ile çalışmaz. Bazı Android Studio sürümlerinin gömülü JDK'sı 25'tir.
-3. Bir emulator (önerilen: API 35) veya cihaz seçip **Run**'a basın.
+2. **Gradle JDK olarak 17 veya 21 seçin (Gradle 8.13, AGP 8.11):** *Settings → Build, Execution, Deployment → Build Tools → Gradle → Gradle JDK*.
+   Bu Gradle sürümü Java 25 ile çalışmaz. Bazı Android Studio sürümlerinin gömülü JDK'sı 25'tir.
+3. Bir emulator veya cihaz seçip **Run**'a basın (minSdk 26, targetSdk 36).
+
+Release imzası için proje kökünde `keystore.properties` (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`) gerekir; bu dosya git'e eklenmez. Dosya yoksa release paketi imzasız üretilir.
 
 API anahtarı **gerekmez**. Uygulama, ücretsiz ve anahtarsız [Open-Meteo](https://open-meteo.com/) API'sini kullanır.
 
@@ -95,6 +97,7 @@ API anahtarı **gerekmez**. Uygulama, ücretsiz ve anahtarsız [Open-Meteo](http
 - Konum yalnızca "Konumumu kullan"a basıldığında ve yaklaşık olarak alınır. Koordinatlar yalnızca hava durumu
   sorgusu için Open-Meteo'ya gönderilir.
 - Favoriler ve tercihler yalnızca cihazda saklanır (Android yedeklemesine dahildir).
+- Tam metin: [Gizlilik Politikası](https://f4tih66.github.io/HavaApp/privacy/)
 
 ## Veri kaynağı ve lisans
 

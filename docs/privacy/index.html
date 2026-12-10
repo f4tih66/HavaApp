@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HavaApp – Gizlilik Politikası / Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #1b1f24; background: #f6f9fd; }
+  h1 { font-size: 1.8rem; margin-bottom: 4px; }
+  h2 { margin-top: 2.2rem; font-size: 1.25rem; }
+  .muted { color: #5b6470; font-size: .95rem; }
+  hr { border: 0; border-top: 1px solid #d9e0e8; margin: 40px 0; }
+  a { color: #0b6aa8; }
+  @media (prefers-color-scheme: dark) { body { background: #0f1419; color: #e3e8ee; } .muted { color: #9aa5b1; } hr { border-color: #2a333d; } a { color: #7cc0f0; } }
+</style>
+</head>
+<body>
+<h1>HavaApp – Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 11 Aralık 2026</p>
+
+<p>Bu politika, Android için HavaApp uygulamasının ("Uygulama") hangi verileri nasıl işlediğini açıklar.
+Uygulama bağımsız bir geliştirici tarafından hazırlanmıştır; hesap oluşturma, reklam, analitik veya
+izleme hizmeti içermez.</p>
+
+<h2>Toplanan ve paylaşılan veriler</h2>
+<ul>
+  <li><strong>Yaklaşık konum (isteğe bağlı):</strong> Yalnızca "Konumumu kullan" düğmesine bastığınızda ve izin verdiğinizde
+    cihazınızın yaklaşık konumu (~1 km hassasiyet) alınır. Koordinatlar iki ondalık basamağa yuvarlanır ve yalnızca
+    hava durumu verisini almak için <a href="https://open-meteo.com/">Open-Meteo</a> API'sine gönderilir.
+    Bulunduğunuz yerin adını göstermek için yuvarlanmış koordinatlar ayrıca cihazınızın yerleşik Android Geocoder
+    servisine (genellikle Google tarafından sağlanır) iletilir. Konum geliştiriciye iletilmez ve konum geçmişi tutulmaz.</li>
+  <li><strong>Arama metni:</strong> Yazdığınız şehir/ilçe adı, sonuçları bulmak için Open-Meteo arama servisine gönderilir.</li>
+  <li><strong>Hava durumu istekleri:</strong> Seçtiğiniz şehrin koordinatları hava durumu ve hava kalitesi verisi için Open-Meteo'ya gönderilir.
+    Open-Meteo, isteklerin teknik olarak işlenmesi için IP adresinizi görebilir; bu konuda
+    <a href="https://open-meteo.com/en/terms#privacy">Open-Meteo gizlilik koşulları</a> geçerlidir.</li>
+</ul>
+
+<h2>Cihazda saklanan veriler</h2>
+<p>Favori şehirleriniz, son aramalarınız, seçili şehir, sıcaklık birimi tercihiniz ve son alınan hava durumu verisi
+(çevrimdışı kullanım için) yalnızca cihazınızda saklanır. Bu veriler Android'in yedekleme özelliği açıksa Google hesabınıza
+yedeklenebilir. Uygulamayı kaldırdığınızda veya uygulama verilerini temizlediğinizde silinir.</p>
+
+<h2>Satış ve reklam</h2>
+<p>Hiçbir veri satılmaz, reklam amacıyla kullanılmaz ve üçüncü taraflarla Open-Meteo dışında paylaşılmaz.
+Tüm ağ trafiği HTTPS ile şifrelenir.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
+
+<h2>İzinler</h2>
+<ul>
+  <li><code>INTERNET</code>: Hava durumu verisini almak için.</li>
+  <li><code>ACCESS_COARSE_LOCATION</code>: İsteğe bağlı "Konumumu kullan" özelliği için. Reddedilirse uygulama şehir aramayla çalışmaya devam eder.</li>
+</ul>
+
+<h2>Değişiklikler ve iletişim</h2>
+<p>Bu politika güncellenirse bu sayfada yayınlanır. Sorularınız için:
+<a href="https://github.com/f4tih66/HavaApp/issues">github.com/f4tih66/HavaApp/issues</a></p>
+
+<hr>
+
+<h1 lang="en">HavaApp – Privacy Policy</h1>
+<div lang="en">
+<p class="muted">Last updated: December 11, 2026</p>
+<p>HavaApp is a weather app by an independent developer. It has no accounts, ads, analytics or tracking.</p>
+<ul>
+  <li><strong>Approximate location (optional):</strong> collected only when you tap "Use my location" and grant permission.
+    Coordinates are rounded and sent solely to the <a href="https://open-meteo.com/">Open-Meteo</a> API to fetch weather data.
+    To show the place name, the rounded coordinates are also passed to the device's built-in Android Geocoder
+    (usually provided by Google). Location is never sent to the developer and no history is kept.</li>
+  <li><strong>Search text and selected city coordinates</strong> are sent to Open-Meteo to return results and forecasts.
+    Open-Meteo may process your IP address to serve requests (see its <a href="https://open-meteo.com/en/terms#privacy">terms</a>).</li>
+  <li><strong>On-device data:</strong> favorites, recent searches, preferences and cached forecasts stay on your device
+    (and in your Android backup if enabled). Uninstalling the app deletes them.</li>
+  <li>No data is sold or used for advertising. All traffic uses HTTPS. The app is not directed at children.</li>
+</ul>
+<p>Contact: <a href="https://github.com/f4tih66/HavaApp/issues">github.com/f4tih66/HavaApp/issues</a></p>
+</div>
+</body>
+</html>

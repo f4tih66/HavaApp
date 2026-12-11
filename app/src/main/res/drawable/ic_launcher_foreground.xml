@@ -1,15 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Hava Asistanım karakteri: atkılı bulut. Görünür alan ortadaki 72dp, güvenli alan 66dp. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Güneş -->
-    <path
-        android:fillColor="#FFFFD54F"
-        android:pathData="M48,44m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
-    <!-- Bulut -->
-    <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M40,76 H72 A12,12 0 0,0 72,52 A16,16 0 0,0 43,48 A14,14 0 0,0 40,76 Z" />
+    <group
+        android:pivotX="55"
+        android:pivotY="59"
+        android:scaleX="0.76"
+        android:scaleY="0.76"
+        android:translateX="-1"
+        android:translateY="-3">
+        <path
+            android:fillColor="#FFFFD54F"
+            android:pathData="M57,42 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M33,74 H75 A13,13 0 0,0 75,48 A19,19 0 0,0 40,45 A14.5,14.5 0 0,0 33,74 Z" />
+        <path
+            android:fillColor="#FF2A2A3A"
+            android:pathData="M44.2,61 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" />
+        <path
+            android:fillColor="#FF2A2A3A"
+            android:pathData="M59.2,61 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" />
+        <path
+            android:fillColor="#FFFFB3B3"
+            android:pathData="M39.3,66.5 a3.2,2 0 1,0 6.4,0 a3.2,2 0 1,0 -6.4,0 Z" />
+        <path
+            android:fillColor="#FFFFB3B3"
+            android:pathData="M63.3,66.5 a3.2,2 0 1,0 6.4,0 a3.2,2 0 1,0 -6.4,0 Z" />
+        <path
+            android:strokeColor="#FF2A2A3A"
+            android:strokeWidth="2.2"
+            android:strokeLineCap="round"
+            android:pathData="M50.5,66 Q54.5,70.5 58.5,66" />
+        <path
+            android:fillColor="#FF2E5BFF"
+            android:pathData="M36,70 Q54,76 74,70 L74,76 Q54,82 36,76 Z" />
+        <path
+            android:fillColor="#FF2E5BFF"
+            android:pathData="M64,74 L70,74 L72,88 L65,87 Z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M65,84 L72,85" />
+    </group>
 </vector>

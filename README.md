@@ -1,4 +1,4 @@
-# HavaApp ⛅
+# Hava Asistanım ⛅
 
 Jetpack Compose ile yazılmış, Clean Architecture + MVVM yapısında bir Android hava durumu uygulaması.
 Şehir arama, konumdan hava durumu, favori şehirler ve karşılaştırma, çevrimdışı önbellek ve

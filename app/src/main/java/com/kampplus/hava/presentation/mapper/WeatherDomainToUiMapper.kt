@@ -184,7 +184,7 @@ class WeatherDomainToUiMapper @Inject constructor(
         append("${condition.emoji} ${city.displayTitle}: $temperature, ${condition.label}\n")
         append("Hissedilen $feelsLike · En yüksek $high / En düşük $low\n")
         append("Tavsiye: $umbrellaAdvice\n")
-        append("— HavaApp ile paylaşıldı")
+        append("— Hava Asistanım ile paylaşıldı")
     }
 
     private fun timeOf(iso: String): String? = iso.takeIf { it.length >= 16 }?.substring(11, 16)

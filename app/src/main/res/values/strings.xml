@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">HavaApp</string>
+    <string name="app_name">Hava Asistanım</string>
 
     <!-- Navigasyon -->
     <string name="nav_weather">Hava</string>
@@ -16,7 +16,7 @@
     <string name="locating">Konum bulunuyor…</string>
 
     <!-- Karşılama -->
-    <string name="welcome_title">HavaApp’e hoş geldin</string>
+    <string name="welcome_title">Hava Asistanım’a hoş geldin</string>
     <string name="welcome_body">Bulunduğun yerin havasını görmek için konumunu kullanabilir ya da bir şehir arayabilirsin.</string>
     <string name="welcome_popular">Popüler şehirler</string>
     <string name="welcome_privacy">Konumun yalnızca yaklaşık olarak (~1 km) kullanılır ve hiçbir yere kaydedilmez.</string>

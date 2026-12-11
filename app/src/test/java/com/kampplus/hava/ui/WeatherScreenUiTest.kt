@@ -116,7 +116,7 @@ class WeatherScreenUiTest {
     @Test
     fun welcomeScreenOffersLocationAndPopularCities() {
         setContent(WeatherUiState(content = WeatherContent.Welcome))
-        compose.onNodeWithText("HavaApp’e hoş geldin").assertIsDisplayed()
+        compose.onNodeWithText("Hava Asistanım’a hoş geldin").assertIsDisplayed()
         compose.onNodeWithText("Ankara").performClick()
         assertTrue(events.last() is WeatherEvent.CitySelected)
     }
